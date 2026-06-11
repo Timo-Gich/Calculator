@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Premium Calculator</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <div class="calc-container">
+        <div class="calc-card">
+            <!-- Header -->
+            <div class="calc-header">
+                <div class="calc-brand">
+                    <span class="brand-icon">✦</span>
+                    <span class="brand-name">Calc</span>
+                </div>
+                <div class="header-actions">
+                    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                        <span class="icon-moon">🌙</span>
+                        <span class="icon-sun">☀️</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Display -->
+            <div class="calc-display">
+                <div class="display-expression" id="expression"></div>
+                <div class="display-result" id="result">0</div>
+                <div class="display-cursor" id="cursor"></div>
+            </div>
+
+            <!-- Keypad -->
+            <div class="calc-keypad">
+                <!-- Row 1 -->
+                <button class="key key-clear" data-value="clear">AC</button>
+                <button class="key key-function" data-value="sign">±</button>
+                <button class="key key-function" data-value="percent">%</button>
+                <button class="key key-operator" data-value="divide">÷</button>
+
+                <!-- Row 2 -->
+                <button class="key key-number" data-value="7">7</button>
+                <button class="key key-number" data-value="8">8</button>
+                <button class="key key-number" data-value="9">9</button>
+                <button class="key key-operator" data-value="multiply">×</button>
+
+                <!-- Row 3 -->
+                <button class="key key-number" data-value="4">4</button>
+                <button class="key key-number" data-value="5">5</button>
+                <button class="key key-number" data-value="6">6</button>
+                <button class="key key-operator" data-value="subtract">−</button>
+
+                <!-- Row 4 -->
+                <button class="key key-number" data-value="1">1</button>
+                <button class="key key-number" data-value="2">2</button>
+                <button class="key key-number" data-value="3">3</button>
+                <button class="key key-operator" data-value="add">+</button>
+
+                <!-- Row 5 -->
+                <button class="key key-number key-zero" data-value="0">0</button>
+                <button class="key key-number" data-value="decimal">.</button>
+                <button class="key key-equals" data-value="equals">=</button>
+            </div>
+
+            <!-- Footer -->
+            <div class="calc-footer">
+                <span class="footer-text">✨ premium calculation</span>
+            </div>
+        </div>
+
+        <!-- Background decorative elements -->
+        <div class="bg-orb bg-orb-1"></div>
+        <div class="bg-orb bg-orb-2"></div>
+        <div class="bg-orb bg-orb-3"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
